@@ -14,7 +14,7 @@ class Main {
       int age = scanner.nextInt();
 
       s.addStudent(new Student(name, age));
-      System.out.println("Student został dodany do bazy.");
+      System.out.println("Student został dodany do bazy. :) ");
 
       scanner.close();
     } catch (IOException e) {
